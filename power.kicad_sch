@@ -10790,7 +10790,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8489b2a5-ce26-493b-8d86-74ad2e8f4bc9")
-		(property "Reference" "C?"
+		(property "Reference" "C43"
 			(at 238.76 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10863,7 +10863,7 @@
 		(instances
 			(project "uterotrack"
 				(path "/02cd0949-8d8d-4522-9baa-94804311f80f/6a4e3269-c311-4139-9dc3-6add873511e3"
-					(reference "C?")
+					(reference "C43")
 					(unit 1)
 				)
 			)
@@ -10959,7 +10959,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a583e37-7aee-4bbf-bf08-629bf17316b0")
-		(property "Reference" "C?"
+		(property "Reference" "C44"
 			(at 245.11 144.7799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11034,7 +11034,7 @@
 		(instances
 			(project "uterotrack"
 				(path "/02cd0949-8d8d-4522-9baa-94804311f80f/6a4e3269-c311-4139-9dc3-6add873511e3"
-					(reference "C?")
+					(reference "C44")
 					(unit 1)
 				)
 			)
@@ -11971,7 +11971,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b56f8c4c-0399-44e2-b8fd-e8ab7288f9ed")
-		(property "Reference" "R?"
+		(property "Reference" "R65"
 			(at 213.36 144.7799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12046,7 +12046,7 @@
 		(instances
 			(project "uterotrack"
 				(path "/02cd0949-8d8d-4522-9baa-94804311f80f/6a4e3269-c311-4139-9dc3-6add873511e3"
-					(reference "R?")
+					(reference "R65")
 					(unit 1)
 				)
 			)
@@ -12504,7 +12504,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ba33279f-406e-482e-83f9-184ee712d865")
-		(property "Reference" "U?"
+		(property "Reference" "U13"
 			(at 222.25 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12589,7 +12589,7 @@
 		(instances
 			(project "uterotrack"
 				(path "/02cd0949-8d8d-4522-9baa-94804311f80f/6a4e3269-c311-4139-9dc3-6add873511e3"
-					(reference "U?")
+					(reference "U13")
 					(unit 1)
 				)
 			)
