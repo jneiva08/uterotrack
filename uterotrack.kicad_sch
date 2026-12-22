@@ -7211,6 +7211,10 @@
 		(uuid "05e9f33b-90c5-4df3-bf44-a9f9e1d3f55e")
 	)
 	(no_connect
+		(at 241.3 76.2)
+		(uuid "0617e712-59bd-463b-9287-c9e3dd181f95")
+	)
+	(no_connect
 		(at 330.2 106.68)
 		(uuid "2c56bb6e-ec3b-47f6-a6be-d2335906a2f2")
 	)
@@ -8077,16 +8081,6 @@
 			(type default)
 		)
 		(uuid "444dc6d2-7b0d-4bfc-8b18-aa67c2f2f28d")
-	)
-	(wire
-		(pts
-			(xy 241.3 76.2) (xy 243.84 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "449457ea-a609-4406-856b-99431591c985")
 	)
 	(wire
 		(pts
@@ -11211,16 +11205,6 @@
 			(justify left bottom)
 		)
 		(uuid "9785dce1-fd41-46c2-9d97-2073802fd21f")
-	)
-	(label "1V8_EN"
-		(at 243.84 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "99cf4adf-3fb0-4c64-977c-4b1ce0eaf25d")
 	)
 	(label "VBackup"
 		(at 180.34 149.86 0)
@@ -20764,7 +20748,7 @@
 				)
 			)
 		)
-		(property "manf#" "CL05B104KO5NNNC"
+		(property "manf#" "0402YC104KAT2A"
 			(at 81.28 72.39 0)
 			(hide yes)
 			(show_name no)

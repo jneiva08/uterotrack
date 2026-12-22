@@ -10801,7 +10801,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 238.76 128.27 90)
+			(at 240.03 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10810,7 +10810,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 238.76 128.5748 0)
 			(hide yes)
 			(show_name no)
@@ -10843,7 +10843,7 @@
 				)
 			)
 		)
-		(property "manf#" "0603YC104JAT2A"
+		(property "manf#" "0402YC104KAT2A"
 			(at 234.95 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -10981,7 +10981,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 240.3348 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -11014,7 +11014,7 @@
 				)
 			)
 		)
-		(property "manf#" "0603YC104JAT2A"
+		(property "manf#" "0402YC104KAT2A"
 			(at 241.3 146.05 0)
 			(hide yes)
 			(show_name no)
