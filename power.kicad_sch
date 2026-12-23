@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "UteroTrack")
-		(rev "1.0.0")
+		(rev "1.1.0")
 		(company "ElectricBlue")
 		(comment 1 "JNeiva")
 	)
