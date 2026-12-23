@@ -6873,7 +6873,7 @@
 		(uuid "03f6a594-8956-4cac-9b51-84ec040fb27a")
 	)
 	(junction
-		(at 302.26 152.4)
+		(at 297.18 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0ebc5636-1aa6-4c51-8fee-6c5fb5d19e90")
@@ -6951,6 +6951,12 @@
 		(uuid "3541b9c9-dbfc-4b0b-902d-ef260f13f6e3")
 	)
 	(junction
+		(at 297.18 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "357a5f90-90fa-4158-bbd5-9a47a0cf2be6")
+	)
+	(junction
 		(at 114.3 238.76)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7003,6 +7009,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6a93d484-e0e2-4cf4-8bfd-44dd58501829")
+	)
+	(junction
+		(at 297.18 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7ae9edfb-d786-448c-977a-d022689641b7")
 	)
 	(junction
 		(at 73.66 68.58)
@@ -7059,7 +7071,7 @@
 		(uuid "9c4f118a-d9ac-4812-94c2-49589c6fdbf4")
 	)
 	(junction
-		(at 302.26 142.24)
+		(at 297.18 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a0124568-f9b8-4733-8c6c-362bf7d163c7")
@@ -7179,7 +7191,7 @@
 		(uuid "f0785b72-c6c8-4d20-9ca2-1fc2342a61ca")
 	)
 	(junction
-		(at 302.26 154.94)
+		(at 297.18 154.94)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f51da911-1066-4cf2-9fd6-7730f1527302")
@@ -7514,7 +7526,7 @@
 	)
 	(wire
 		(pts
-			(xy 302.26 154.94) (xy 302.26 157.48)
+			(xy 297.18 154.94) (xy 297.18 157.48)
 		)
 		(stroke
 			(width 0)
@@ -7624,7 +7636,7 @@
 	)
 	(wire
 		(pts
-			(xy 302.26 142.24) (xy 302.26 152.4)
+			(xy 297.18 142.24) (xy 297.18 152.4)
 		)
 		(stroke
 			(width 0)
@@ -7654,7 +7666,7 @@
 	)
 	(wire
 		(pts
-			(xy 302.26 157.48) (xy 307.34 157.48)
+			(xy 297.18 157.48) (xy 302.26 157.48)
 		)
 		(stroke
 			(width 0)
@@ -7694,7 +7706,7 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 142.24) (xy 302.26 142.24)
+			(xy 302.26 142.24) (xy 297.18 142.24)
 		)
 		(stroke
 			(width 0)
@@ -7944,6 +7956,16 @@
 	)
 	(wire
 		(pts
+			(xy 302.26 165.1) (xy 297.18 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3673ac1e-e76e-4dc2-af6d-450ff7613bb4")
+	)
+	(wire
+		(pts
 			(xy 45.72 147.32) (xy 48.26 147.32)
 		)
 		(stroke
@@ -8064,7 +8086,7 @@
 	)
 	(wire
 		(pts
-			(xy 299.72 154.94) (xy 302.26 154.94)
+			(xy 294.64 154.94) (xy 297.18 154.94)
 		)
 		(stroke
 			(width 0)
@@ -8074,7 +8096,7 @@
 	)
 	(wire
 		(pts
-			(xy 302.26 152.4) (xy 302.26 154.94)
+			(xy 297.18 152.4) (xy 297.18 154.94)
 		)
 		(stroke
 			(width 0)
@@ -8094,7 +8116,7 @@
 	)
 	(wire
 		(pts
-			(xy 314.96 157.48) (xy 327.66 157.48)
+			(xy 309.88 157.48) (xy 327.66 157.48)
 		)
 		(stroke
 			(width 0)
@@ -8151,6 +8173,16 @@
 			(type default)
 		)
 		(uuid "4bedcdda-24bc-4039-8441-5fa7c65984c9")
+	)
+	(wire
+		(pts
+			(xy 302.26 162.56) (xy 297.18 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d8c7f19-163d-4d3b-a0ab-64240705ed51")
 	)
 	(wire
 		(pts
@@ -8214,6 +8246,26 @@
 	)
 	(wire
 		(pts
+			(xy 309.88 165.1) (xy 327.66 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56e64fbe-ace5-448f-bf7c-8bb38e9915d7")
+	)
+	(wire
+		(pts
+			(xy 297.18 162.56) (xy 297.18 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "577eb1d1-2e05-4ca6-b5ea-4f7229cea091")
+	)
+	(wire
+		(pts
 			(xy 205.74 243.84) (xy 208.28 243.84)
 		)
 		(stroke
@@ -8254,7 +8306,7 @@
 	)
 	(wire
 		(pts
-			(xy 314.96 154.94) (xy 327.66 154.94)
+			(xy 309.88 154.94) (xy 327.66 154.94)
 		)
 		(stroke
 			(width 0)
@@ -8301,6 +8353,16 @@
 			(type default)
 		)
 		(uuid "5dec0cfb-e93c-4949-965e-7a97727440c2")
+	)
+	(wire
+		(pts
+			(xy 309.88 162.56) (xy 327.66 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ee8c816-af7d-4af2-bdd6-7c27789345a4")
 	)
 	(wire
 		(pts
@@ -8514,16 +8576,6 @@
 	)
 	(wire
 		(pts
-			(xy 325.12 162.56) (xy 327.66 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ea411de-061e-465d-b66a-6b961d03112e")
-	)
-	(wire
-		(pts
 			(xy 45.72 182.88) (xy 48.26 182.88)
 		)
 		(stroke
@@ -8731,6 +8783,16 @@
 			(type default)
 		)
 		(uuid "7aef83de-d5de-4f2c-9eb1-9a74805d6604")
+	)
+	(wire
+		(pts
+			(xy 297.18 165.1) (xy 297.18 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bdb73d1-80b5-4c78-897d-750091443586")
 	)
 	(wire
 		(pts
@@ -8981,16 +9043,6 @@
 			(type default)
 		)
 		(uuid "8c30f461-abbc-4595-84ff-6e367a6c1279")
-	)
-	(wire
-		(pts
-			(xy 325.12 165.1) (xy 327.66 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8c8bf27c-f28a-4cfa-a02b-944a674379ad")
 	)
 	(wire
 		(pts
@@ -9394,7 +9446,7 @@
 	)
 	(wire
 		(pts
-			(xy 302.26 152.4) (xy 307.34 152.4)
+			(xy 297.18 152.4) (xy 302.26 152.4)
 		)
 		(stroke
 			(width 0)
@@ -9554,7 +9606,7 @@
 	)
 	(wire
 		(pts
-			(xy 302.26 134.62) (xy 340.36 134.62)
+			(xy 297.18 134.62) (xy 340.36 134.62)
 		)
 		(stroke
 			(width 0)
@@ -9594,7 +9646,7 @@
 	)
 	(wire
 		(pts
-			(xy 302.26 154.94) (xy 307.34 154.94)
+			(xy 297.18 154.94) (xy 302.26 154.94)
 		)
 		(stroke
 			(width 0)
@@ -9714,7 +9766,7 @@
 	)
 	(wire
 		(pts
-			(xy 314.96 152.4) (xy 327.66 152.4)
+			(xy 309.88 152.4) (xy 327.66 152.4)
 		)
 		(stroke
 			(width 0)
@@ -9894,7 +9946,7 @@
 	)
 	(wire
 		(pts
-			(xy 302.26 134.62) (xy 302.26 142.24)
+			(xy 297.18 134.62) (xy 297.18 142.24)
 		)
 		(stroke
 			(width 0)
@@ -10244,7 +10296,7 @@
 	)
 	(wire
 		(pts
-			(xy 314.96 142.24) (xy 327.66 142.24)
+			(xy 309.88 142.24) (xy 327.66 142.24)
 		)
 		(stroke
 			(width 0)
@@ -11087,7 +11139,7 @@
 		(uuid "7c09c248-e98a-4f41-949e-9d8c7834f79d")
 	)
 	(label "I2C_PWR"
-		(at 299.72 154.94 180)
+		(at 294.64 154.94 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11507,7 +11559,7 @@
 		(uuid "cead4801-c0d5-467f-9651-075c83d470cf")
 	)
 	(label "BNO_RST"
-		(at 325.12 142.24 180)
+		(at 322.58 142.24 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12431,7 +12483,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 311.15 157.48 90)
+		(at 306.07 157.48 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12441,7 +12493,7 @@
 		(dnp no)
 		(uuid "13df888d-78a4-4a78-9319-f68595c87e8f")
 		(property "Reference" "R62"
-			(at 306.07 156.21 90)
+			(at 300.99 156.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12451,7 +12503,7 @@
 			)
 		)
 		(property "Value" "2k2"
-			(at 311.15 157.48 90)
+			(at 306.07 157.48 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12461,7 +12513,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 311.15 159.258 90)
+			(at 306.07 159.258 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12472,7 +12524,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 311.15 157.48 0)
+			(at 306.07 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12483,7 +12535,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 311.15 157.48 0)
+			(at 306.07 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12494,7 +12546,7 @@
 			)
 		)
 		(property "manf#" "CRCW04022K20FKED"
-			(at 311.15 157.48 0)
+			(at 306.07 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14061,7 +14113,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 311.15 154.94 90)
+		(at 306.07 154.94 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14071,7 +14123,7 @@
 		(dnp no)
 		(uuid "3af4cb8d-1735-41cd-9ea9-eaa364767264")
 		(property "Reference" "R61"
-			(at 306.07 153.67 90)
+			(at 300.99 153.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14081,7 +14133,7 @@
 			)
 		)
 		(property "Value" "2k2"
-			(at 311.15 154.94 90)
+			(at 306.07 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14091,7 +14143,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 311.15 156.718 90)
+			(at 306.07 156.718 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14102,7 +14154,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 311.15 154.94 0)
+			(at 306.07 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14113,7 +14165,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 311.15 154.94 0)
+			(at 306.07 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14124,7 +14176,7 @@
 			)
 		)
 		(property "manf#" "CRCW04022K20FKED"
-			(at 311.15 154.94 0)
+			(at 306.07 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19231,7 +19283,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 311.15 152.4 90)
+		(at 306.07 152.4 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19241,7 +19293,7 @@
 		(dnp no)
 		(uuid "9dfc34b6-02c0-4b64-baff-4b6bca200a5b")
 		(property "Reference" "R60"
-			(at 306.07 151.13 90)
+			(at 300.99 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19251,7 +19303,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 311.15 152.4 90)
+			(at 306.07 152.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19261,7 +19313,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 311.15 154.178 90)
+			(at 306.07 154.178 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19272,7 +19324,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 311.15 152.4 0)
+			(at 306.07 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19283,7 +19335,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 311.15 152.4 0)
+			(at 306.07 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19294,7 +19346,7 @@
 			)
 		)
 		(property "manf#" "CRCW040210K0FKED"
-			(at 311.15 152.4 0)
+			(at 306.07 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20867,6 +20919,96 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 306.07 162.56 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b9fdee90-5ba6-4a2d-abfc-e8c67f745068")
+		(property "Reference" "R22"
+			(at 300.99 161.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2k2"
+			(at 306.07 162.56 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 306.07 164.338 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 306.07 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 306.07 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manf#" "CRCW04022K20FKED"
+			(at 306.07 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c4b9a76-aa59-4d0d-8aeb-5422730cc5be")
+		)
+		(pin "2"
+			(uuid "b74e7013-2558-4d74-aae7-ca200d979aef")
+		)
+		(instances
+			(project "uterotrack"
+				(path "/02cd0949-8d8d-4522-9baa-94804311f80f"
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 66.04 157.48 0)
 		(mirror y)
@@ -22112,7 +22254,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 311.15 142.24 90)
+		(at 306.07 165.1 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22120,9 +22262,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "da5d5940-9ff6-4565-8d63-ede109f3b25a")
-		(property "Reference" "R59"
-			(at 306.07 140.97 90)
+		(uuid "d9b337ee-a1a6-4bd0-81d6-35a660c67196")
+		(property "Reference" "R25"
+			(at 300.99 163.83 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22131,8 +22273,8 @@
 				)
 			)
 		)
-		(property "Value" "10k"
-			(at 311.15 142.24 90)
+		(property "Value" "2k2"
+			(at 306.07 165.1 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22142,7 +22284,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 311.15 144.018 90)
+			(at 306.07 166.878 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22153,7 +22295,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 311.15 142.24 0)
+			(at 306.07 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22164,7 +22306,97 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 311.15 142.24 0)
+			(at 306.07 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manf#" "CRCW04022K20FKED"
+			(at 306.07 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "db8beb02-8153-4727-836e-cee0126b7a99")
+		)
+		(pin "2"
+			(uuid "cb9bbdf0-a9d0-4b76-b214-41df767fb465")
+		)
+		(instances
+			(project "uterotrack"
+				(path "/02cd0949-8d8d-4522-9baa-94804311f80f"
+					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 306.07 142.24 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "da5d5940-9ff6-4565-8d63-ede109f3b25a")
+		(property "Reference" "R59"
+			(at 300.99 140.97 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 306.07 142.24 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 306.07 144.018 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 306.07 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 306.07 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22175,7 +22407,7 @@
 			)
 		)
 		(property "manf#" "CRCW040210K0FKED"
-			(at 311.15 142.24 0)
+			(at 306.07 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
